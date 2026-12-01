@@ -46,7 +46,6 @@ In the grid, `Y` means a player holds the card, `N` means they do not, and a bla
 
 <img width="369" height="537" alt="Screenshot 2026-12-01 222749" src="https://github.com/user-attachments/assets/6d0b2831-2bf1-4e5c-94e3-675b013c2618" />
 
-
 ## License
 
 This project is licensed under the MIT License.
